@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support – Bullseye: Dart Counter</title>
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://scotland1912.github.io/bullseye/support/">
+<link rel="alternate" hreflang="en" href="https://scotland1912.github.io/bullseye/support/">
+<link rel="alternate" hreflang="de" href="https://scotland1912.github.io/bullseye/support/de/">
+<link rel="alternate" hreflang="nl" href="https://scotland1912.github.io/bullseye/support/nl/">
+<link rel="alternate" hreflang="x-default" href="https://scotland1912.github.io/bullseye/support/">
+<script>
+  (function () {
+    try {
+      if (new URLSearchParams(location.search).get("lang") === "en") return;
+      var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+      var first = String(langs[0] || "").toLowerCase();
+      if (first.indexOf("de") === 0) location.replace("de/");
+      else if (first.indexOf("nl") === 0) location.replace("nl/");
+    } catch (e) {}
+  })();
+</script>
+<style>
+  :root { --bg: #ffffff; --fg: #1d1d1f; --secondary: #6e6e73; --accent: #ff2d55; --separator: #d2d2d7; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #000000; --fg: #f5f5f7; --secondary: #a1a1a6; --accent: #ff375f; --separator: #424245; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 24px 80px; }
+  nav.lang { display: flex; justify-content: flex-end; gap: 16px; font-size: 14px; margin-bottom: 32px; }
+  nav.lang a { color: var(--secondary); }
+  nav.lang a[aria-current] { color: var(--fg); font-weight: 600; }
+  h1 { font-size: 40px; line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 8px; }
+  h2 { font-size: 22px; letter-spacing: -0.01em; margin: 40px 0 8px; }
+  p, ul { margin: 0 0 14px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 4px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .meta { color: var(--secondary); margin-bottom: 32px; }
+  .summary { border-left: 3px solid var(--accent); padding: 4px 0 4px 16px; margin: 24px 0; }
+  address { font-style: normal; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--separator); color: var(--secondary); font-size: 14px; }
+  details { border-bottom: 1px solid var(--separator); padding: 14px 0; }
+  details:first-of-type { border-top: 1px solid var(--separator); }
+  summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--secondary); font-weight: 400; }
+  details[open] summary::after { content: "−"; }
+  details p { margin: 10px 0 0; }
+  .button { display: inline-block; background: var(--accent); color: #fff; font-weight: 600; padding: 10px 20px; border-radius: 980px; margin: 4px 0 14px; }
+  .button:hover { text-decoration: none; opacity: 0.9; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="lang"><a href="../support/?lang=en" hreflang="en" aria-current="page">English</a> <a href="../support/de/" hreflang="de">Deutsch</a> <a href="../support/nl/" hreflang="nl">Nederlands</a></nav>
+  <h1>Support</h1>
+  <p class="meta">Bullseye: Dart Counter</p>
+  <p>Questions, problems or ideas for Bullseye: Dart Counter? I'm happy to help.</p>
+
+  <h2>Contact</h2>
+  <a class="button" href="mailto:melanie.noetzel.dev@icloud.com?subject=Bullseye%20Support">Email support</a>
+  <p>Write to <a href="mailto:melanie.noetzel.dev@icloud.com">melanie.noetzel.dev@icloud.com</a>. To help me solve problems quickly, please include your device model, your iOS or iPadOS version and the app version (shown on the App Store page or in Settings → General → iPhone Storage → Bullseye).</p>
+
+  <h2>Frequently asked questions</h2>
+  <details>
+    <summary>Do I need an internet connection?</summary>
+    <p>No. Bullseye works completely offline. An internet connection is only needed to download the app and to buy or restore Bullseye Premium through the App Store.</p>
+  </details>
+  <details>
+    <summary>Where are my players, games and statistics stored?</summary>
+    <p>Only locally on your device. They are not sent to me or anyone else. If you set up a new device from an iCloud or device backup, your data is usually restored with it.</p>
+  </details>
+  <details>
+    <summary>Which game modes are available?</summary>
+    <p>Currently X01. You can choose straight, double or master in and out separately.</p>
+  </details>
+  <details>
+    <summary>How do I enter a bust?</summary>
+    <p>Enter 0 points for that visit.</p>
+  </details>
+  <details>
+    <summary>What does Bullseye Premium include?</summary>
+    <p>Extended statistics, voice input for scores, smart quick inputs and your complete game history. Without Premium, the app keeps the last 10 games in the history.</p>
+  </details>
+  <details>
+    <summary>How do I restore my purchase?</summary>
+    <p>Bullseye Premium is linked to your Apple ID. Make sure you are signed in with the same Apple ID you used for the purchase, then tap “Restore Purchases” on the Premium screen in the app.</p>
+  </details>
+  <details>
+    <summary>How do I cancel my subscription?</summary>
+    <p>Open Settings on your iPhone or iPad, tap your name, then Subscriptions, and choose Bullseye. You can also manage it at <a href="https://apps.apple.com/account/subscriptions">apps.apple.com/account/subscriptions</a>. Cancel at least 24 hours before the end of the current period to avoid being charged for the next one.</p>
+  </details>
+  <details>
+    <summary>How do I request a refund?</summary>
+    <p>Refunds are handled by Apple, not by me. You can request one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+  </details>
+  <details>
+    <summary>Voice input doesn't work. What can I do?</summary>
+    <p>Open Settings → Bullseye and make sure access to the microphone and speech recognition is turned on. Voice input is part of Bullseye Premium.</p>
+  </details>
+  <details>
+    <summary>How do I delete all my data?</summary>
+    <p>Deleting the app from your device removes all data stored by Bullseye.</p>
+  </details>
+  <details>
+    <summary>I have an idea for a new feature.</summary>
+    <p>Great! Send me an email. I read every suggestion.</p>
+  </details>
+
+  <footer>© 2026 Melanie Noetzel · <a href="../privacy/?lang=en">Privacy Policy</a></footer>
+</main>
+</body>
+</html>
